@@ -1,0 +1,74 @@
+[
+  {
+    "id": "build-a-city",
+    "name": "Build a City",
+    "sports": ["soccer", "basketball", "football"],
+    "ages": "3–6",
+    "minPlayers": 1,
+    "summary": "Kids build their own 'city' with cones and practice movement/ball control without knocking them down.",
+    "detail": "The city represents the field of play. Kids have total ownership of their specific 'building' (cone). Movement evolves from running to sport-specific ball control. It serves as both a warm-up and a framework for storytelling throughout the session."
+  },
+  {
+    "id": "cops-robbers",
+    "name": "Cops & Robbers",
+    "sports": ["soccer", "basketball", "football"],
+    "ages": "5–11",
+    "minPlayers": 3,
+    "summary": "The classic game of tag. Robbers try to avoid being tagged by Cops. If tagged, Robbers perform a skill 'fine' to get back in.",
+    "detail": "Focuses on spatial awareness and ball protection under pressure. Fines are never punishments; they are high-repetition skill blocks. Jailbreaks encourage teamwork and communication among the Robbers."
+  },
+  {
+    "id": "go-freeze",
+    "name": "Go Freeze / Red Light Green Light",
+    "sports": ["soccer", "basketball", "football"],
+    "ages": "3–6",
+    "minPlayers": 1,
+    "summary": "Movement and listening. Kids go on 'Green' and must freeze immediately on 'Red'.",
+    "detail": "Introduces the concept of 'Body Control.' For older kids, add complexity by requiring a specific stance on freeze (e.g., Triple Threat in basketball or Sole-on-Ball in soccer)."
+  },
+  {
+    "id": "shark-attack",
+    "name": "Shark Attack / Ship Shark Shore",
+    "sports": ["soccer", "basketball", "football"],
+    "ages": "5–11",
+    "minPlayers": 4,
+    "summary": "Kids run between safe zones (Ship/Shore). When 'Shark Attack' is called, they must cross the middle without being tagged by the Shark.",
+    "detail": "Simulates transition moments and fast breaks. Coaches should reward the 'patient sharks' who wait for the right moment to attack rather than sprinting early."
+  },
+  {
+    "id": "builders-bulldozers",
+    "name": "Builders & Bulldozers",
+    "sports": ["soccer", "basketball"],
+    "ages": "5–11",
+    "minPlayers": 2,
+    "summary": "Builders stand cones up. Bulldozers knock them down. Everyone dribbles the whole time.",
+    "detail": "A high-chaos game that forces players to keep their heads up while dribbling. It builds 'peripheral vision' as players must look for cones while avoiding other players."
+  },
+  {
+    "id": "rainbow-drill",
+    "name": "The Rainbow Drill",
+    "sports": ["soccer", "basketball", "football"],
+    "ages": "3–8",
+    "minPlayers": 1,
+    "summary": "A multi-station circuit where each color cone represents a different skill or movement.",
+    "detail": "Great for managing different skill levels. You can vary the difficulty of each 'color' station to challenge advanced kids while keeping it achievable for beginners."
+  },
+  {
+    "id": "sneaky-pirates",
+    "name": "Sneaky Pirates",
+    "sports": ["soccer", "basketball", "football"],
+    "ages": "3–11",
+    "minPlayers": 2,
+    "summary": "Kids sneak up to steal the coach's treasure and bring it back to their ship, freezing whenever the coach turns around.",
+    "detail": "Focuses on 'Stealth Dribbling' (soft touches) and sudden stops. Teaches kids that speed is useless without the ability to stop and control the ball instantly."
+  },
+  {
+    "id": "king-gate",
+    "name": "King of the Gate",
+    "sports": ["soccer", "basketball", "football"],
+    "ages": "7–11",
+    "minPlayers": 3,
+    "summary": "1v1 competition. The attacker tries to dribble through one of two gates defended by the 'King'.",
+    "detail": "The ultimate game for teaching fakes and 'selling' a direction. Attackers learn to read the defender's body weight and attack the open space."
+  }
+]
